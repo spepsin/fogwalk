@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fog Walk — Reveal the map as you walk</title>
+<meta name="description" content="Your city is hidden under fog. Every step you take reveals it — forever. A private, fog-of-war walking explorer for iPhone.">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+  :root {
+    --bg: #05070f;
+    --bg2: #0a1226;
+    --card: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.10);
+    --text: #e8eef7;
+    --muted: #93a1b8;
+    --cyan: #3ee0ff;
+    --mint: #5cffc0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(1200px 800px at 70% -10%, #12224a 0%, var(--bg2) 45%, var(--bg) 100%);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 64px 24px 80px; }
+  .hero { text-align: center; padding-bottom: 48px; }
+  .hero img {
+    width: 112px; height: 112px; border-radius: 26px;
+    box-shadow: 0 12px 40px rgba(62, 224, 255, 0.25);
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.2rem);
+    font-weight: 850;
+    letter-spacing: 0.06em;
+    background: linear-gradient(90deg, var(--cyan), var(--mint));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .tagline { font-size: 1.25rem; color: var(--muted); margin-top: 12px; }
+  .tagline strong { color: var(--text); }
+  .badge {
+    display: inline-block; margin-top: 24px;
+    padding: 10px 22px; border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted); font-size: 0.9rem;
+  }
+  .features { display: grid; gap: 14px; margin: 40px 0; }
+  .feature {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px 22px;
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .feature .icon { font-size: 1.5rem; line-height: 1.3; }
+  .feature h3 { font-size: 1.02rem; margin-bottom: 2px; }
+  .feature p { color: var(--muted); font-size: 0.95rem; }
+  .privacy-callout {
+    text-align: center;
+    border: 1px solid rgba(92, 255, 192, 0.25);
+    background: rgba(92, 255, 192, 0.06);
+    border-radius: 18px;
+    padding: 24px;
+    margin: 40px 0;
+  }
+  .privacy-callout p { color: var(--muted); font-size: 0.98rem; }
+  .privacy-callout a { color: var(--mint); }
+  footer {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid var(--border);
+    text-align: center; color: var(--muted); font-size: 0.9rem;
+  }
+  footer a { color: var(--cyan); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .links { margin-bottom: 12px; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="icon.png" alt="Fog Walk app icon">
+    <h1>FOG WALK</h1>
+    <p class="tagline">Your city is hidden under fog.<br><strong>Every step you take reveals it — forever.</strong></p>
+    <span class="badge">Coming soon to the App Store · iPhone · iOS 17+</span>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <div class="icon">🌫️</div>
+      <div>
+        <h3>Explore your own city like a new one</h3>
+        <p>The map starts fully fogged — even street names are hidden. Walking permanently clears the fog everywhere you go.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="icon">📈</div>
+      <div>
+        <h3>Watch your world grow</h3>
+        <p>Live area counter, a progress ring for your 5&nbsp;km home zone, day streaks, and a haptic tick every time you break new ground.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="icon">☁️</div>
+      <div>
+        <h3>Synced across your devices</h3>
+        <p>Progress follows your iCloud account to your next iPhone — stored in <em>your</em> private iCloud, never on our servers. We don't have servers.</p>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="icon">🔒</div>
+      <div>
+        <h3>Private by design</h3>
+        <p>No account, no ads, no analytics, no tracking. Your location history is processed on your device and is impossible for us to see.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="privacy-callout">
+    <p>Fog Walk collects <strong>no data whatsoever</strong>.<br>
+    Read the full <a href="privacy.html">Privacy Policy</a> — it's short, because there's nothing to disclose.</p>
+  </div>
+
+  <footer>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:pepsins@icloud.com">Support: pepsins@icloud.com</a>
+    </div>
+    <p>© 2026 Pepsin Selvaraj. Maps by Apple Maps.</p>
+  </footer>
+</div>
+</body>
+</html>
